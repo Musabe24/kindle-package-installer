@@ -1,0 +1,8 @@
+{
+  "items": [{
+    "name": "Kindle Package Installer",
+    "action": "/bin/sh",
+    "params": "/mnt/us/extensions/kindlepackages/panel.sh",
+    "status": false
+  }]
+}
